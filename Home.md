@@ -1,0 +1,1 @@
+A short detail on how Grubless(and other simple operating systems) boot up.
